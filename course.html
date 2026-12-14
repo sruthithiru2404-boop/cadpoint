@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Courses | CADPOINT Kumbakonam</title>
+  <meta name="description" content="Arts and Science (programming, DCA, Excel, Tally, SAP) and Engineering (Civil, Mechanical, Electrical) courses at CADPOINT Kumbakonam.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="pg-course">
+
+  <header class="site-header">
+    <a href="index.html" class="brand"><img src="logo.png" alt="CADPOINT Authorized Training Centre, Kumbakonam"></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="course.html" aria-current="page">Courses</a>
+      <a href="training-facility.html">Training and Facility</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html" class="btn btn-red">Student Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="progress" id="progress"></div>
+    <section class="page-hero ph-course">
+      <span class="fl">AutoCAD</span>
+      <span class="fl">Python</span>
+      <span class="fl">Tally</span>
+      <span class="fl">SolidWorks</span>
+      <span class="fl">Java</span>
+      <span class="fl">SAP FICO</span>
+      <span class="fl">Revit</span>
+      <span class="fl">Advanced Excel</span>
+      <div class="wrap">
+        <p class="crumbs"><a href="index.html">Home</a> / Courses</p>
+        <h1>Our courses</h1>
+        <p>Courses for Arts and Science students and for Engineering students (Civil, Mechanical and Electrical).</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="reveal filters" aria-label="Course category">
+          <button class="chip active" data-filter="all">All</button>
+          <button class="chip" data-filter="arts">Arts and Science</button>
+          <button class="chip" data-filter="programming">Programming</button>
+          <button class="chip" data-filter="graphic">Graphic Design</button>
+          <button class="chip" data-filter="civil">Civil</button>
+          <button class="chip" data-filter="mech">Mechanical</button>
+          <button class="chip" data-filter="elec">Electrical</button>
+        </div>
+
+        <div class="course-group" id="arts" data-cat="arts">
+          <div class="group-head reveal reveal-left">
+            <span class="stream-label">Arts and Science</span>
+            <h2>Computer, Accounting and Office</h2>
+            <p>DCA, Excel, Tally, SAP and accounting courses for commerce, BBA, BCA and arts students and for office jobs.</p>
+          </div>
+          <div class="course-grid">
+          <article class="course reveal reveal-rise" style="--d:0.00s">
+            <span class="ci" data-n="3" data-logo="dca" aria-hidden="true">DCA</span>
+            <h3>DCA (Diploma in Computer Applications)</h3>
+            <p>Computer fundamentals, MS Word, Excel, PowerPoint, internet and an introduction to programming.</p>
+            <p class="meta">Duration: 6 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.08s">
+            <span class="ci" data-n="2" data-logo="ms-office" aria-hidden="true">MS</span>
+            <h3>MS Office and Office Automation</h3>
+            <p>Word, Excel, PowerPoint and Outlook for everyday office work, plus typing practice.</p>
+            <p class="meta">Duration: 1 month</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.16s">
+            <span class="ci" data-n="2" data-logo="excel" aria-hidden="true">XL</span>
+            <h3>Advanced Excel</h3>
+            <p>Formulas, lookups, pivot tables, charts, dashboards and an introduction to macros.</p>
+            <p class="meta">Duration: 1 month</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.24s">
+            <span class="ci" data-n="2" data-logo="tally-prime" aria-hidden="true">TP</span>
+            <h3>Tally Prime with GST</h3>
+            <p>Company creation, vouchers, inventory, GST entries and final accounts in Tally Prime.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.00s">
+            <span class="ci" data-n="2" data-logo="accounting" aria-hidden="true">Tx</span>
+            <h3>Computerized Accounting and Taxation</h3>
+            <p>Accounting basics, GST returns, TDS and Income Tax basics with practical entries.</p>
+            <p class="meta">Duration: 3 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.08s">
+            <span class="ci" data-n="3" data-logo="sap-fico" aria-hidden="true">SAP</span>
+            <h3>SAP FICO (Finance and Controlling)</h3>
+            <p>SAP finance basics, general ledger, accounts payable and receivable, and cost centres.</p>
+            <p class="meta">Duration: 3 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.16s">
+            <span class="ci" data-n="2" data-logo="tally-erp9" aria-hidden="true">T9</span>
+            <h3>Basic Tally ERP 9</h3>
+            <p>Company creation, ledgers, vouchers and basic accounting management in Tally ERP 9.</p>
+            <p class="meta">Duration: 1 month</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.24s">
+            <span class="ci" data-n="2" data-logo="tally-erp9-diploma" aria-hidden="true">T9</span>
+            <h3>Diploma Tally ERP 9</h3>
+            <p>Accounting, inventory and payroll management with taxation, GST and POS invoicing in Tally ERP 9.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.00s">
+            <span class="ci" data-n="3" data-logo="tally-erp9-pro" aria-hidden="true">T9+</span>
+            <h3>Professional Tally ERP 9 + GST</h3>
+            <p>Complete Tally ERP 9 course: accounting, inventory, payroll and GST taxation for real office work.</p>
+            <p class="meta">Duration: 3 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.08s">
+            <span class="ci" data-n="2" data-logo="ms-access" aria-hidden="true">Ac</span>
+            <h3>MS Access (Database)</h3>
+            <p>Tables, queries, forms and reports to build small business databases.</p>
+            <p class="meta">Duration: 1 month</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.16s">
+            <span class="ci" data-n="2" data-logo="typewriting" aria-hidden="true">Aa</span>
+            <h3>Typewriting</h3>
+            <p>Keyboard practice and speed building for office jobs and typing exams.</p>
+            <p class="meta">Duration: 1 month</p>
+          </article>
+          </div>
+        </div>
+
+        <div class="course-group" id="programming" data-cat="programming">
+          <div class="group-head reveal reveal-left">
+            <span class="stream-label">Arts and Science</span>
+            <h2>Programming</h2>
+            <p>Learn the languages and technologies that software companies ask for, from the basics to full projects.</p>
+          </div>
+          <div class="course-grid">
+          <article class="course reveal reveal-rise" style="--d:0.00s">
+            <span class="ci" data-n="1" data-logo="c" aria-hidden="true">C</span>
+            <h3>C Programming</h3>
+            <p>Logic building, loops, arrays, functions, pointers and file handling. The best first language.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.08s">
+            <span class="ci" data-n="3" data-logo="cpp" aria-hidden="true">C++</span>
+            <h3>C++ Programming</h3>
+            <p>Object-oriented programming, classes, inheritance, templates and the STL.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.16s">
+            <span class="ci" data-n="2" data-logo="java" aria-hidden="true">Jv</span>
+            <h3>Java Programming (Core Java)</h3>
+            <p>Java basics, OOP, collections, exceptions, multithreading and small projects.</p>
+            <p class="meta">Duration: 3 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.24s">
+            <span class="ci" data-n="2" data-logo="advanced-java" aria-hidden="true">J+</span>
+            <h3>Advanced Java (JSP, Servlets, Spring Boot)</h3>
+            <p>JDBC, Servlets, JSP, Hibernate and Spring Boot to build web applications.</p>
+            <p class="meta">Duration: 3 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.00s">
+            <span class="ci" data-n="2" data-logo="python" aria-hidden="true">Py</span>
+            <h3>Python Programming</h3>
+            <p>Python basics, functions, file handling, OOP and automation scripts.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.08s">
+            <span class="ci" data-n="2" data-logo="data-science" aria-hidden="true">DS</span>
+            <h3>Python for Data Science</h3>
+            <p>NumPy, Pandas, Matplotlib and data cleaning with real datasets.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.16s">
+            <span class="ci" data-n="2" data-logo="machine-learning" aria-hidden="true">AI</span>
+            <h3>Machine Learning and AI Basics</h3>
+            <p>Regression, classification, clustering and a simple AI project with Python.</p>
+            <p class="meta">Duration: 3 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.24s">
+            <span class="ci" data-n="3" data-logo="web-design" aria-hidden="true">&lt;/&gt;</span>
+            <h3>Web Design (HTML, CSS and JavaScript)</h3>
+            <p>Build responsive websites from scratch and publish your own portfolio.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.00s">
+            <span class="ci" data-n="2" data-logo="javascript" aria-hidden="true">JS</span>
+            <h3>JavaScript and React</h3>
+            <p>Modern JavaScript, DOM, APIs and building single page apps with React.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.08s">
+            <span class="ci" data-n="3" data-logo="php" aria-hidden="true">PHP</span>
+            <h3>PHP and MySQL</h3>
+            <p>Dynamic websites, forms, login systems and database connectivity.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.16s">
+            <span class="ci" data-n="2" data-logo="mern" aria-hidden="true">FS</span>
+            <h3>Full Stack Web Development (MERN)</h3>
+            <p>MongoDB, Express, React and Node.js, from a database to a deployed app.</p>
+            <p class="meta">Duration: 4 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.24s">
+            <span class="ci" data-n="3" data-logo="sql" aria-hidden="true">SQL</span>
+            <h3>SQL and Database (MySQL, Oracle)</h3>
+            <p>Tables, queries, joins, views, procedures and database design.</p>
+            <p class="meta">Duration: 1 month</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.00s">
+            <span class="ci" data-n="2" data-logo="csharp" aria-hidden="true">C#</span>
+            <h3>C# and .NET</h3>
+            <p>C# language, Windows applications and ASP.NET web development.</p>
+            <p class="meta">Duration: 3 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.08s">
+            <span class="ci" data-n="3" data-logo="dsa" aria-hidden="true">DSA</span>
+            <h3>Data Structures and Algorithms</h3>
+            <p>Arrays, linked lists, stacks, queues, trees, graphs, sorting and searching.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.16s">
+            <span class="ci" data-n="2" data-logo="android" aria-hidden="true">An</span>
+            <h3>Android App Development</h3>
+            <p>Build Android apps with Kotlin or Java, layouts, databases and publishing.</p>
+            <p class="meta">Duration: 3 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.24s">
+            <span class="ci" data-n="2" data-logo="testing" aria-hidden="true">QA</span>
+            <h3>Software Testing (Manual and Selenium)</h3>
+            <p>Test cases, bug reporting, automation with Selenium and interview preparation.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.00s">
+            <span class="ci" data-n="2" data-logo="visual-basic" aria-hidden="true">VB</span>
+            <h3>Visual Basic</h3>
+            <p>Build Windows applications with forms, controls and database connectivity.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          </div>
+        </div>
+
+        <div class="course-group" id="graphic" data-cat="graphic">
+          <div class="group-head reveal reveal-left">
+            <span class="stream-label">Arts and Science</span>
+            <h2>Graphic Designing</h2>
+            <p>Design, print and video editing courses for creative careers, advertising and printing work.</p>
+          </div>
+          <div class="course-grid">
+          <article class="course reveal reveal-rise" style="--d:0.00s">
+            <span class="ci" data-n="2" data-logo="photoshop" aria-hidden="true">Ps</span>
+            <h3>Photoshop</h3>
+            <p>Photo editing, retouching, layers, and designing posters and web graphics.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.08s">
+            <span class="ci" data-n="2" data-logo="illustrator" aria-hidden="true">Ai</span>
+            <h3>Illustrator</h3>
+            <p>Vector logos, icons and illustrations for print and web.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.16s">
+            <span class="ci" data-n="2" data-logo="indesign" aria-hidden="true">Id</span>
+            <h3>InDesign</h3>
+            <p>Page layout for brochures, magazines and books.</p>
+            <p class="meta">Duration: 1 month</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.24s">
+            <span class="ci" data-n="2" data-logo="pagemaker" aria-hidden="true">Pm</span>
+            <h3>PageMaker</h3>
+            <p>Page layout for newsletters, forms and small print jobs.</p>
+            <p class="meta">Duration: 1 month</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.00s">
+            <span class="ci" data-n="2" data-logo="coreldraw" aria-hidden="true">Cd</span>
+            <h3>CorelDRAW</h3>
+            <p>Vector design, logos, flex banners and print-ready artwork.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.08s">
+            <span class="ci" data-n="2" data-logo="video-editing" aria-hidden="true">Ve</span>
+            <h3>Sound and Video Editing</h3>
+            <p>Edit video and audio, add effects and titles, and export finished videos.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          </div>
+        </div>
+
+        <div class="course-group" id="civil" data-cat="civil">
+          <div class="group-head reveal reveal-left">
+            <span class="stream-label">Engineering</span>
+            <h2>Civil Engineering</h2>
+            <p>Drawing, structural design, estimation and project planning software for civil engineering students and site engineers.</p>
+          </div>
+          <div class="course-grid">
+          <article class="course reveal reveal-rise" style="--d:0.00s">
+            <span class="ci" data-n="1" data-logo="autocad" aria-hidden="true">A</span>
+            <h3>AutoCAD 2D and 3D</h3>
+            <p>Drawing, editing, dimensioning, layouts and plotting. Build real drawing sheets from day one.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.08s">
+            <span class="ci" data-n="2" data-logo="revit" aria-hidden="true">Rv</span>
+            <h3>Revit Architecture</h3>
+            <p>Model a building in BIM, produce plans, sections, schedules and walkthroughs.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.16s">
+            <span class="ci" data-n="2" data-logo="staad" aria-hidden="true">ST</span>
+            <h3>STAAD.Pro Structural Design</h3>
+            <p>Analyse and design beams, columns, slabs and frames, and read the results with confidence.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.24s">
+            <span class="ci" data-n="2" data-logo="etabs" aria-hidden="true">ET</span>
+            <h3>ETABS for Buildings</h3>
+            <p>Analysis and design of multi-storey RCC buildings, including wind and earthquake loads.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.00s">
+            <span class="ci" data-n="2" data-logo="civil-3d" aria-hidden="true">C3</span>
+            <h3>Civil 3D (Roads and Surveying)</h3>
+            <p>Surface modelling, alignments, profiles and earthwork quantities.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.08s">
+            <span class="ci" data-n="3" data-logo="estimation" aria-hidden="true">Est</span>
+            <h3>Estimation and Costing</h3>
+            <p>Quantity take-off, rate analysis and bill of quantities using Excel on real house plans.</p>
+            <p class="meta">Duration: 1 month</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.16s">
+            <span class="ci" data-n="2" data-logo="primavera" aria-hidden="true">P6</span>
+            <h3>Primavera P6 and MS Project</h3>
+            <p>Plan, schedule and track construction projects with bar charts and critical path.</p>
+            <p class="meta">Duration: 1 month</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.24s">
+            <span class="ci" data-n="2" data-logo="3ds-max" aria-hidden="true">3D</span>
+            <h3>3ds Max and SketchUp</h3>
+            <p>Create 3D models, lighting and realistic renders for interiors and exteriors.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.00s">
+            <span class="ci" data-n="2" data-logo="revit-mep" aria-hidden="true">RM</span>
+            <h3>Revit MEP</h3>
+            <p>Model mechanical, electrical and plumbing services inside a BIM building model.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.08s">
+            <span class="ci" data-n="2" data-logo="revit-structural" aria-hidden="true">RS</span>
+            <h3>Revit Structural</h3>
+            <p>Structural modelling of columns, beams, slabs and foundations, with schedules and drawings.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.16s">
+            <span class="ci" data-n="3" data-logo="prosteel" aria-hidden="true">Pro</span>
+            <h3>ProSteel (Steel Detailing)</h3>
+            <p>Model steel structures and produce fabrication and detailing drawings.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.24s">
+            <span class="ci" data-n="3" data-logo="sap2000" aria-hidden="true">S2K</span>
+            <h3>SAP2000 (Structural Analysis)</h3>
+            <p>Analyse and design frames, trusses and bridges with SAP2000.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.00s">
+            <span class="ci" data-n="2" data-logo="safe" aria-hidden="true">SF</span>
+            <h3>SAFE (Slab and Foundation Design)</h3>
+            <p>Design of slabs, raft and footing foundations using CSI SAFE.</p>
+            <p class="meta">Duration: 1 month</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.08s">
+            <span class="ci" data-n="2" data-logo="ansys-civil" aria-hidden="true">AN</span>
+            <h3>ANSYS Civil</h3>
+            <p>Finite element analysis of structural and civil components with ANSYS.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.16s">
+            <span class="ci" data-n="3" data-logo="quantity-takeoff" aria-hidden="true">QTO</span>
+            <h3>Quantity Take-Off</h3>
+            <p>Take off quantities from drawings and prepare bills of quantities (BOQ).</p>
+            <p class="meta">Duration: 1 month</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.24s">
+            <span class="ci" data-n="2" data-logo="microstation" aria-hidden="true">Mi</span>
+            <h3>MicroStation</h3>
+            <p>2D drafting and 3D modelling for civil and infrastructure drawings.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.00s">
+            <span class="ci" data-n="2" data-logo="maya" aria-hidden="true">Ma</span>
+            <h3>Maya (3D Modelling and Animation)</h3>
+            <p>Create 3D models, textures and animations with Autodesk Maya.</p>
+            <p class="meta">Duration: 3 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.08s">
+            <span class="ci" data-n="2" data-logo="vray" aria-hidden="true">VR</span>
+            <h3>V-Ray Rendering</h3>
+            <p>Lighting, materials and photorealistic rendering for interior and exterior scenes.</p>
+            <p class="meta">Duration: 1 month</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.16s">
+            <span class="ci" data-n="2" data-logo="lumion" aria-hidden="true">Lu</span>
+            <h3>Lumion</h3>
+            <p>Quick architectural visualisation, walkthrough videos and animations.</p>
+            <p class="meta">Duration: 1 month</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.24s">
+            <span class="ci" data-n="3" data-logo="ppm" aria-hidden="true">PPM</span>
+            <h3>PPM Concept</h3>
+            <p>Project planning and management basics: scope, scheduling, resources and cost control.</p>
+            <p class="meta">Duration: 1 month</p>
+          </article>
+          </div>
+        </div>
+
+        <div class="course-group" id="mech" data-cat="mech">
+          <div class="group-head reveal reveal-left">
+            <span class="stream-label">Engineering</span>
+            <h2>Mechanical Engineering</h2>
+            <p>Design, analysis and manufacturing software for mechanical, automobile and production engineering students.</p>
+          </div>
+          <div class="course-grid">
+          <article class="course reveal reveal-rise" style="--d:0.00s">
+            <span class="ci" data-n="1" data-logo="autocad-mechanical" aria-hidden="true">A</span>
+            <h3>AutoCAD Mechanical</h3>
+            <p>2D machine drawings, tolerances, standard parts and production drawings.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.08s">
+            <span class="ci" data-n="2" data-logo="solidworks" aria-hidden="true">SW</span>
+            <h3>SolidWorks</h3>
+            <p>Part, assembly and drawing modelling, plus sheet metal and surface basics.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.16s">
+            <span class="ci" data-n="2" data-logo="catia" aria-hidden="true">CA</span>
+            <h3>CATIA</h3>
+            <p>Part design, assembly design, drafting and surface modelling.</p>
+            <p class="meta">Duration: 3 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.24s">
+            <span class="ci" data-n="2" data-logo="creo" aria-hidden="true">Cr</span>
+            <h3>Creo Parametric</h3>
+            <p>Parametric 3D modelling, assemblies, drawings and mechanism design.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.00s">
+            <span class="ci" data-n="2" data-logo="inventor" aria-hidden="true">In</span>
+            <h3>Autodesk Inventor</h3>
+            <p>3D mechanical design, frame generator, weldments and drawings.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.08s">
+            <span class="ci" data-n="2" data-logo="ansys" aria-hidden="true">AN</span>
+            <h3>ANSYS (Analysis)</h3>
+            <p>Static structural, thermal and fluid flow analysis with meshing and result study.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.16s">
+            <span class="ci" data-n="3" data-logo="cnc" aria-hidden="true">CNC</span>
+            <h3>CNC Programming (Mastercam)</h3>
+            <p>G-code and M-code, toolpaths for turning and milling, and simulation.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.24s">
+            <span class="ci" data-n="2" data-logo="fusion-360" aria-hidden="true">F3</span>
+            <h3>Fusion 360</h3>
+            <p>Design, simulation and CAM in one cloud-based tool.</p>
+            <p class="meta">Duration: 1 month</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.00s">
+            <span class="ci" data-n="2" data-logo="nx" aria-hidden="true">NX</span>
+            <h3>NX CAD / CAM / CAE</h3>
+            <p>Siemens NX for 3D design, machining toolpaths and engineering analysis.</p>
+            <p class="meta">Duration: 3 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.08s">
+            <span class="ci" data-n="2" data-logo="hvac" aria-hidden="true">HV</span>
+            <h3>HVAC Design</h3>
+            <p>Heat load calculation, duct and piping layouts for heating, ventilation and air conditioning.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.16s">
+            <span class="ci" data-n="2" data-logo="gdt" aria-hidden="true">GD</span>
+            <h3>GD&T</h3>
+            <p>Geometric dimensioning and tolerancing: symbols, datums and reading engineering drawings.</p>
+            <p class="meta">Duration: 1 month</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.24s">
+            <span class="ci" data-n="2" data-logo="plant-3d" aria-hidden="true">P3</span>
+            <h3>AutoCAD Plant 3D</h3>
+            <p>Model piping, equipment and plant layouts, with isometrics and reports.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.00s">
+            <span class="ci" data-n="2" data-logo="solid-edge" aria-hidden="true">SE</span>
+            <h3>Solid Edge</h3>
+            <p>Part, assembly and drafting design with Solid Edge.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.08s">
+            <span class="ci" data-n="2" data-logo="pdms" aria-hidden="true">PD</span>
+            <h3>PDMS (Plant Design)</h3>
+            <p>Plant design with piping, equipment and structures, and drawing extraction.</p>
+            <p class="meta">Duration: 3 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.16s">
+            <span class="ci" data-n="2" data-logo="tekla" aria-hidden="true">Tk</span>
+            <h3>Tekla Structures</h3>
+            <p>Model steel and concrete structures and prepare detailing drawings.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          </div>
+        </div>
+
+        <div class="course-group" id="elec" data-cat="elec">
+          <div class="group-head reveal reveal-left">
+            <span class="stream-label">Engineering</span>
+            <h2>Electrical and Electronics Engineering</h2>
+            <p>Drawing, simulation, automation and power system software for EEE, ECE and diploma students.</p>
+          </div>
+          <div class="course-grid">
+          <article class="course reveal reveal-rise" style="--d:0.00s">
+            <span class="ci" data-n="1" data-logo="autocad-electrical" aria-hidden="true">A</span>
+            <h3>AutoCAD Electrical</h3>
+            <p>Circuit drawings, panel layouts, wire numbering and reports.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.08s">
+            <span class="ci" data-n="2" data-logo="etap" aria-hidden="true">ET</span>
+            <h3>ETAP (Power System Analysis)</h3>
+            <p>Single line diagrams, load flow, short circuit and protection studies.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.16s">
+            <span class="ci" data-n="2" data-logo="matlab" aria-hidden="true">ML</span>
+            <h3>MATLAB and Simulink</h3>
+            <p>Programming, plotting and simulation of electrical and control systems.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.24s">
+            <span class="ci" data-n="3" data-logo="plc" aria-hidden="true">PLC</span>
+            <h3>PLC and SCADA</h3>
+            <p>Ladder programming, HMI screens and industrial automation practice.</p>
+            <p class="meta">Duration: 3 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.00s">
+            <span class="ci" data-n="2" data-logo="dialux" aria-hidden="true">DX</span>
+            <h3>DIALux Lighting Design</h3>
+            <p>Indoor and outdoor lighting design, lux calculations and reports.</p>
+            <p class="meta">Duration: 1 month</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.08s">
+            <span class="ci" data-n="2" data-logo="pvsyst" aria-hidden="true">PV</span>
+            <h3>PVsyst Solar Design</h3>
+            <p>Size and simulate solar PV systems and estimate energy yield.</p>
+            <p class="meta">Duration: 1 month</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.16s">
+            <span class="ci" data-n="2" data-logo="proteus" aria-hidden="true">Pr</span>
+            <h3>Proteus and PCB Design</h3>
+            <p>Circuit simulation, schematic capture and PCB layout.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          <article class="course reveal reveal-rise" style="--d:0.24s">
+            <span class="ci" data-n="2" data-logo="arduino" aria-hidden="true">Em</span>
+            <h3>Embedded Systems (Arduino)</h3>
+            <p>Microcontroller programming, sensors and small embedded projects.</p>
+            <p class="meta">Duration: 2 months</p>
+          </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <h2 class="reveal">Not sure which course to choose?</h2>
+      <p class="reveal" style="--d:.1s">Tell us your degree and your goal and we will suggest the right one.</p>
+      <a href="contact.html" class="btn reveal" style="--d:.2s">Talk to us</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="f-col f-about">
+        <a href="index.html" class="f-logo"><img src="logo.png" alt="CADPOINT Authorized Training Centre, Kumbakonam"></a>
+        <p>ISO 9001 certified authorized training centre in Kumbakonam. Job-oriented Arts and Science and Engineering courses with practical training.</p>
+        <ul class="social" aria-label="Social links">
+          <li><a href="https://wa.me/919894865423" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="#" target="_blank" rel="noopener">YouTube</a></li>
+        </ul>
+      </div>
+
+      <div class="f-col">
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="course.html">Courses</a></li>
+          <li><a href="training-facility.html">Training and Facility</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="login.html">Student Login</a></li>
+        </ul>
+      </div>
+
+      <div class="f-col">
+        <h4>Our courses</h4>
+        <ul>
+          <li><a href="course.html#arts">Arts and Science</a></li>
+          <li><a href="course.html#programming">Programming</a></li>
+          <li><a href="course.html#civil">Civil Engineering</a></li>
+          <li><a href="course.html#mech">Mechanical Engineering</a></li>
+          <li><a href="course.html#elec">Electrical Engineering</a></li>
+        </ul>
+      </div>
+
+      <div class="f-col">
+        <h4>Contact us</h4>
+        <address>
+          CADPOINT Authorized Training Centre,<br>
+          No. 11, 1st Floor, Al-Ain Plaza,<br>
+          Johnselvaraj Nagar, Near Bus Stand,<br>
+          Kumbakonam, Tamil Nadu 612001.
+        </address>
+        <p class="f-line"><strong>Phone:</strong> <a href="tel:+919894865423">+91 98948 65423</a></p>
+        <p class="f-line"><strong>Timings:</strong> Mon to Sat, 9:00 AM to 7:00 PM</p>
+        <a href="contact.html" class="btn btn-red f-btn">Book a demo class</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="wrap footer-row">
+        <p>&copy; <span id="year"></span> CADPOINT Authorized Training Centre, Kumbakonam. All rights reserved.</p>
+        <p>ISO 9001 : 2008 certified institution</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919894865423" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+  <script src="script.js"></script>
+</body>
+</html>
